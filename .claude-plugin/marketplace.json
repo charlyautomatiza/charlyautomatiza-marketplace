@@ -1,0 +1,23 @@
+{
+  "name": "charlyautomatiza-marketplace",
+  "owner": {
+    "name": "Charly Automatiza",
+    "url": "https://github.com/charlyautomatiza"
+  },
+  "plugins": [
+    {
+      "name": "grafana-k6",
+      "source": {
+        "source": "github",
+        "repo": "charlyautomatiza/grafana-k6-plugin",
+        "ref": "v0.1.0"
+      },
+      "description": "Claude Skills for k6 performance testing with interactive planning, executor selection, script validation, and multi-environment configuration.",
+      "metadata": {
+        "version": "0.1.0",
+        "category": "performance-testing",
+        "license": "MIT"
+      }
+    }
+  ]
+}
